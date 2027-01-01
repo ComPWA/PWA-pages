@@ -1520,7 +1520,7 @@ dev = [
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "quarto-cli" },
-    { name = "ruff" },
+    { name = "ruff", specifier = ">=0.17.7" },
     { name = "sympy" },
     { name = "ty" },
     { name = "types-python-dateutil" },
